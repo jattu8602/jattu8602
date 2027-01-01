@@ -42,6 +42,12 @@ export const sections = [
 // accent: orange | cyan | hot | violet | amber
 export const projects = [
   {
+    id: 'outlawed', name: 'Outlawed 2.0', tag: 'Flagship · Solo build', accent: 'hot', logo: null,
+    desc: 'A whole life in law on one platform: CLAT mock tests, the Lexia study assistant, and OUT Study, 3D rooms where students study side by side.',
+    metric: '6 career stages · 5 3D study rooms', linkLabel: 'outlawed.live',
+    tech: ['Next.js', '3D rooms', 'AI assistant', 'Android'],
+  },
+  {
     id: 'notesmates', name: 'NotesMates', tag: 'EdTech platform', accent: 'orange', logo: 'notesmates.png',
     desc: "RGPV's go-to notes platform: study material, PYQs and academic tools, with subscriptions and Razorpay payments built in.",
     metric: '100K+ page views · 2,000+ students', linkLabel: 'notesmates.in',
@@ -54,16 +60,10 @@ export const projects = [
     tech: ['ESP32', 'Next.js', 'Firebase', 'Flutter'],
   },
   {
-    id: 'outlawed', name: 'Outlawed', tag: 'AI · Test prep', accent: 'hot', logo: null,
-    desc: 'CLAT and AILET prep with timed mock tests, instant score analytics, subscription tiers and a growing set of AI features.',
-    metric: '1,000+ aspirants', linkLabel: 'outlawed.in',
-    tech: ['Next.js', 'AI features', 'Payments', 'Analytics'],
-  },
-  {
-    id: 'daksh', name: 'Daksh Edu', tag: 'Social platform', accent: 'amber', logo: 'daksh.png',
-    desc: 'Instagram-style learning network for students: feeds, profiles and rich media on a scalable, API-first backend.',
-    metric: 'Adopted by schools across India', linkLabel: 'dakshedu.in',
-    tech: ['Next.js', 'API Routes', 'Media delivery'],
+    id: 'gogreen', name: 'GoGreen', tag: 'Hackathon build', accent: 'amber', logo: null,
+    desc: 'AI-powered travel and city sustainability app, built in 48 hours on the TomTom and Google Maps APIs.',
+    metric: 'Top 5 of 2,000+ · Kriyeta 4.0', linkLabel: '48-hour build',
+    tech: ['React Native', 'Google Maps', 'TomTom', 'Clerk'],
   },
   {
     id: 'energinai', name: 'EnergInAI', tag: 'Mobile · AI', accent: 'violet', logo: 'energinai.png',
