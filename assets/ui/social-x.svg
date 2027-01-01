@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 59 38" width="59" height="38" role="img" aria-label="X">
+<title>X</title>
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}</style>
+<defs><path id="bodyBold-55" d="M15.9 0L1 0L25.4-36.4L1.7-72L16.4-72L32.9-46.7L49.1-72L64.0-72L40.3-36.4L64.5 0L49.8 0L32.9-26.2L15.9 0Z"/></defs>
+<rect x=".5" y=".5" width="58" height="37" rx="19" fill="#101018" stroke="#2a2a3c"/>
+<path transform="translate(14,11) scale(0.67)" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" fill="#f6f2ea"/>
+<g fill="#f6f2ea" ><use href="#bodyBold-55" transform="translate(38,23.6) scale(0.13)"/></g>
+</svg>
