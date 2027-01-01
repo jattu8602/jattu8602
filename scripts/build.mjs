@@ -11,7 +11,7 @@ import sharp from 'sharp';
 import * as si from 'simple-icons';
 import { C, T, ROOT, textWidth, paragraph, chipRow, svg, write, r2 } from './src/lib.mjs';
 import { hero as heroChar, heroCss, heroDefs, chip as mascot, chipCss } from './src/character.mjs';
-import { profile, stats, projects, honors, stack, socials, sections } from './src/data.mjs';
+import { profile, stats, projects, honors, stack, socials, sections, flagship, shots, work } from './src/data.mjs';
 
 const W = 880;
 
@@ -210,10 +210,89 @@ ${eq}`;
   });
 }
 
+// ---------------------------------------------------------------- flagship banner
+function buildFlagship() {
+  const H = 268, f = flagship, acc = C.hot;
+  const lead = paragraph(f.lead, { x: 32, y: 128, width: 500, lineHeight: 20.5, maxLines: 4, font: 'body', size: 13.6, fill: '#c6c3d4' });
+  const nameW = textWidth(f.name, { font: 'display', size: 34 });
+  const linkW = textWidth(f.link, { font: 'monoBold', size: 11.5 });
+  const chips = chipRow(f.tech, { x: 32 + linkW + 62, y: 218, h: 26, size: 10.5, fg: C.text, bg: C.panel2, stroke: C.line, maxWidth: 400 });
+  const gx = 588, gw = 130, gh = 96;
+  const facts = f.facts.map((s, i) => {
+    const x = gx + (i % 2) * (gw + 12), y = 36 + Math.floor(i / 2) * (gh + 12);
+    return `<rect x="${x}" y="${y}" width="${gw}" height="${gh}" rx="14" fill="${C.ink}" fill-opacity=".55" stroke="${C.line}"/>
+<g class="num" style="animation-delay:${r2(i * 0.7)}s">${T(s.value, { x: x + 16, y: y + 50, font: 'display', size: 30, fill: 'url(#fg)' })}</g>
+${T(s.label.toUpperCase(), { x: x + 16, y: y + 74, font: 'mono', size: 8.6, fill: C.mute, ls: 0.9 })}`;
+  }).join('');
+  const body = `
+<g clip-path="url(#fc)">
+  <rect width="${W}" height="${H}" fill="${C.panel}"/>
+  <circle class="glow" cx="${W - 120}" cy="20" r="300" fill="url(#fglow)"/>
+  <circle class="glow g2" cx="60" cy="${H + 40}" r="220" fill="url(#fglow2)"/>
+</g>
+<path class="tw" d="M32,45 l5,-5 l5,5 l-5,5Z" fill="${acc}"/>
+${T(f.tag.toUpperCase(), { x: 52, y: 49, font: 'monoBold', size: 10.2, fill: acc, ls: 1.5 })}
+${T(f.name, { x: 32, y: 96, font: 'display', size: 34, fill: C.text })}
+${T(f.jp, { x: 32 + nameW + 16, y: 94, font: 'jp', size: 16, fill: C.dim })}
+${lead.svg}
+<rect x="32" y="218" width="${r2(linkW + 50)}" height="26" rx="13" fill="${acc}"/>
+${T(f.link, { x: 46, y: 235, font: 'monoBold', size: 11.5, fill: C.ink })}
+<g class="nudge">${arrow(r2(46 + linkW + 10), 226.5, 8, C.ink, 2)}</g>
+${chips.svg}
+${facts}
+<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="22" fill="none" stroke="${C.line}"/>
+<rect class="trace" x=".75" y=".75" width="${W - 1.5}" height="${H - 1.5}" rx="22" fill="none" stroke="${acc}" stroke-width="1.8" pathLength="100" stroke-dasharray="7 93" stroke-linecap="round"/>`;
+  const css = `
+.trace{animation:trace 9s linear infinite}@keyframes trace{to{stroke-dashoffset:-100}}
+.glow{animation:glow 6s ease-in-out infinite}.g2{animation-delay:-3s}@keyframes glow{0%,100%{opacity:.5}50%{opacity:1}}
+.num{animation:num 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:left center}@keyframes num{0%,30%,100%{transform:scale(1)}12%{transform:scale(1.08)}}
+.tw{animation:tw 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes tw{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(90deg) scale(1.25)}}
+.nudge{animation:nudge 1.6s ease-in-out infinite}@keyframes nudge{0%,100%{transform:translate(0,0)}50%{transform:translate(2.5px,-2.5px)}}`;
+  const defs = `${panelDefs('fc', W, H, 22)}
+<radialGradient id="fglow"><stop offset="0" stop-color="${acc}" stop-opacity=".26"/><stop offset="1" stop-color="${acc}" stop-opacity="0"/></radialGradient>
+<radialGradient id="fglow2"><stop offset="0" stop-color="${C.orange}" stop-opacity=".16"/><stop offset="1" stop-color="${C.orange}" stop-opacity="0"/></radialGradient>
+<linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.amber}"/><stop offset="1" stop-color="${acc}"/></linearGradient>`;
+  write('flagship.svg', svg({ w: W, h: H, css, defs, body, title: `${f.name} — ${f.lead}` }));
+}
+
+// ---------------------------------------------------------------- framed screenshots
+async function buildShots() {
+  const CW = 430, BAR = 28, IH = 269, CAP = 62, CH = BAR + IH + CAP;
+  for (const [i, s] of shots.entries()) {
+    const acc = C[s.accent];
+    const buf = await sharp(path.join(ROOT, 'assets', 'shots', s.file)).resize(CW * 2, IH * 2, { fit: 'cover', position: 'top' }).webp({ quality: 74 }).toBuffer();
+    const urlW = textWidth(s.url, { font: 'mono', size: 9 });
+    const idx = `${String(i + 1).padStart(2, '0')} / ${String(shots.length).padStart(2, '0')}`;
+    const body = `
+<g clip-path="url(#sc)">
+  <rect width="${CW}" height="${CH}" fill="${C.panel}"/>
+  <rect width="${CW}" height="${BAR}" fill="${C.panel2}"/>
+  <circle cx="18" cy="14" r="3.6" fill="${C.hot}"/><circle cx="30" cy="14" r="3.6" fill="${C.amber}"/><circle cx="42" cy="14" r="3.6" fill="${C.cyan}"/>
+  <rect x="58" y="6.5" width="${r2(urlW + 22)}" height="15" rx="7.5" fill="${C.ink}"/>
+  ${T(s.url, { x: 69, y: 17.2, font: 'mono', size: 9, fill: C.mute })}
+  <image href="data:image/webp;base64,${buf.toString('base64')}" x="0" y="${BAR}" width="${CW}" height="${IH}" preserveAspectRatio="xMidYMin slice"/>
+  <rect class="sheen" x="-120" y="${BAR}" width="90" height="${IH}" fill="url(#sh)"/>
+  <rect x="0" y="${BAR + IH}" width="${CW}" height="1" fill="${C.line}"/>
+</g>
+<path class="tw" d="M18,${BAR + IH + 22} l4.5,-4.5 l4.5,4.5 l-4.5,4.5Z" fill="${acc}"/>
+${T(s.title, { x: 36, y: BAR + IH + 26.5, font: 'displayBold', size: 12.6, fill: C.text })}
+${T(idx, { x: CW - 18, y: BAR + IH + 26, font: 'mono', size: 9, fill: C.dim, anchor: 'end', ls: 0.6 })}
+${T(s.sub, { x: 18, y: BAR + IH + 46.5, font: 'body', size: 11.6, fill: C.mute })}
+<rect x=".5" y=".5" width="${CW - 1}" height="${CH - 1}" rx="18" fill="none" stroke="${C.line}"/>
+<rect class="trace" x=".75" y=".75" width="${CW - 1.5}" height="${CH - 1.5}" rx="18" fill="none" stroke="${acc}" stroke-width="1.6" pathLength="100" stroke-dasharray="8 92" stroke-linecap="round"/>`;
+    const css = `
+.trace{animation:trace 8s linear infinite;animation-delay:-${r2(i * 1.3)}s}@keyframes trace{to{stroke-dashoffset:-100}}
+.sheen{animation:sheen 7s ease-in-out infinite;animation-delay:${r2(i * 1.1)}s}@keyframes sheen{0%,70%{transform:translateX(0) skewX(-14deg)}100%{transform:translateX(${CW + 260}px) skewX(-14deg)}}
+.tw{animation:tw 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes tw{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(90deg) scale(1.25)}}`;
+    const defs = `${panelDefs('sc', CW, CH, 18)}<linearGradient id="sh"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>`;
+    write(`shot-${s.id}.svg`, svg({ w: CW, h: CH, css, defs, body, title: `${s.title} — ${s.sub}` }));
+  }
+}
+
 // ---------------------------------------------------------------- project cards
-async function buildProjects() {
+async function buildCards(list, prefix) {
   const CW = 430, CH = 244;
-  for (const [i, p] of projects.entries()) {
+  for (const [i, p] of list.entries()) {
     const acc = C[p.accent];
     const idx = String(i + 1).padStart(2, '0');
     const logo = p.logo
@@ -247,7 +326,7 @@ ${chips.svg}
 .nudge{animation:nudge 1.6s ease-in-out infinite}@keyframes nudge{0%,100%{transform:translate(0,0)}50%{transform:translate(2.5px,-2.5px)}}`;
     const defs = `${panelDefs('cc', CW, CH, 20)}<clipPath id="lg${i}"><rect x="25" y="25" width="48" height="48" rx="11"/></clipPath>
 <radialGradient id="cg"><stop offset="0" stop-color="${acc}" stop-opacity=".22"/><stop offset="1" stop-color="${acc}" stop-opacity="0"/></radialGradient>`;
-    write(`project-${p.id}.svg`, svg({ w: CW, h: CH, css, defs, body, title: `${p.name} — ${p.desc}` }));
+    write(`${prefix}-${p.id}.svg`, svg({ w: CW, h: CH, css, defs, body, title: `${p.name} — ${p.desc}` }));
   }
 }
 
@@ -385,7 +464,10 @@ fs.rmSync(path.join(ROOT, 'assets', 'ui'), { recursive: true, force: true });
 buildHero();
 buildStats();
 buildHeaders();
-await buildProjects();
+buildFlagship();
+await buildShots();
+await buildCards(projects, 'project');
+await buildCards(work, 'work');
 buildHonors();
 buildStack();
 buildQuest();
