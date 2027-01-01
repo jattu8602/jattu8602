@@ -24,7 +24,7 @@
 
 I'm a Computer Science (AI & Data Science) student at LNCT Bhopal who would rather ship a product than finish a tutorial. I work across the whole stack: **Next.js and TypeScript** on the web, **React Native and Flutter** on mobile, and **ESP32 firmware** when the problem needs hardware.
 
-- **Shipping** products real students use every day: NotesMates, PresentSir and Outlawed
+- **Shipping** products real students use every day: Outlawed 2.0, NotesMates and PresentSir
 - **Exploring** AI features inside products, and scalable, secure architectures on Google Cloud
 - **Competing** in hackathons: four finals and podiums so far, one of them solo
 - **Reading up on** distributed systems and transformers, and writing about both on [my blog](https://www.niteshjatin.me/)
@@ -32,16 +32,16 @@ I'm a Computer Science (AI & Data Science) student at LNCT Bhopal who would rath
 <p><img src="assets/ui/h-projects.svg" width="100%" alt="02 — Shipped" /></p>
 
 <p align="center">
+  <a href="https://outlawed.live"><img src="assets/ui/project-outlawed.svg" width="415" alt="Outlawed 2.0 — flagship solo build. A whole life in law on one platform: CLAT mock tests, the Lexia study assistant and OUT Study, 3D study rooms. Next.js, 3D rooms, AI assistant, Android." /></a>
   <a href="https://notesmates.in"><img src="assets/ui/project-notesmates.svg" width="415" alt="NotesMates — RGPV's go-to notes platform. 100K+ page views, 2,000+ students. Next.js, Prisma, shadcn/ui, Razorpay." /></a>
   <a href="https://presentsir.in"><img src="assets/ui/project-presentsir.svg" width="415" alt="PresentSir — ESP32 smart attendance with custom firmware and a real-time cloud dashboard. ESP32, Next.js, Firebase, Flutter." /></a>
-  <a href="https://outlawed.in"><img src="assets/ui/project-outlawed.svg" width="415" alt="Outlawed — CLAT and AILET prep with timed mock tests, analytics and AI features. 1,000+ aspirants." /></a>
-  <a href="https://dakshedu.in"><img src="assets/ui/project-daksh.svg" width="415" alt="Daksh Edu — Instagram-style learning network for students, adopted by schools across India." /></a>
+  <img src="assets/ui/project-gogreen.svg" width="415" alt="GoGreen — AI travel and city sustainability app built in 48 hours. Top 5 of 2,000+ at Kriyeta 4.0. React Native, Google Maps, TomTom, Clerk." />
   <a href="https://apps.apple.com/us/app/energinai/id6761161398"><img src="assets/ui/project-energinai.svg" width="415" alt="EnergInAI — React Native app for smart energy monitoring with an AI energy intelligence platform. Live on the App Store." /></a>
   <a href="https://play.google.com/store/apps/details?id=in.notesmates.assignmates"><img src="assets/ui/project-assignmates.svg" width="415" alt="AssignMates — Flutter app for assignment help. Live on Google Play." /></a>
 </p>
 
 <p align="center">
-  <sub>Also shipped: <a href="https://ssb.calmchase.com">SSB CalmChase</a> (SSB interview prep platform) · <a href="https://play.google.com/store/apps/details?id=provider.in">Provider</a> (find hostels, PGs and flats) · <a href="http://energinai.com/">energinai.com</a></sub>
+  <sub>Also worked on, as an intern: <a href="https://www.anugatai.com">Anugat AI</a> (app and website) · <a href="https://ssb.calmchase.com">SSB CalmChase</a> (app and website) · <a href="https://www.themediatimes.live">The Media Times</a> · and shipped <a href="https://play.google.com/store/apps/details?id=provider.in">Provider</a> (find hostels, PGs and flats)</sub>
 </p>
 
 <p><img src="assets/ui/h-honors.svg" width="100%" alt="03 — Battle record" /></p>
