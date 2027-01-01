@@ -29,10 +29,30 @@ I'm a Computer Science (AI & Data Science) student at LNCT Bhopal who would rath
 - **Competing** in hackathons: four finals and podiums so far, one of them solo
 - **Reading up on** distributed systems and transformers, and writing about both on [my blog](https://www.niteshjatin.me/)
 
-<p><img src="assets/ui/h-projects.svg" width="100%" alt="02 — Shipped" /></p>
+<p><img src="assets/ui/h-flagship.svg" width="100%" alt="02 — Outlawed 2.0" /></p>
+
+<p><a href="https://outlawed.live"><img src="assets/ui/flagship.svg" width="100%" alt="Outlawed 2.0 — flagship solo build, design to deploy. It started as a CLAT mock-test site; version 2.0 is a platform for a whole life in law, with OUT Study, a set of 3D study rooms, inside it. 6 career stages, 5 3D study rooms, 58 daily GK sets, 2 languages in Lexia." /></a></p>
 
 <p align="center">
-  <a href="https://outlawed.live"><img src="assets/ui/project-outlawed.svg" width="415" alt="Outlawed 2.0 — flagship solo build. A whole life in law on one platform: CLAT mock tests, the Lexia study assistant and OUT Study, 3D study rooms. Next.js, 3D rooms, AI assistant, Android." /></a>
+  <a href="https://outlawed.live/study"><img src="assets/shots/out-study.gif" width="720" alt="Scrolling through OUT Study: the Grand Library 3D room, the shared focus clock and the character creator." /></a>
+</p>
+
+<p align="center">
+  <a href="https://outlawed.live"><img src="assets/ui/shot-home.svg" width="415" alt="Outlawed 2.0 home screen: one journey through six career stages, asking where you are now." /></a>
+  <a href="https://outlawed.live/study"><img src="assets/ui/shot-study.svg" width="415" alt="OUT Study: five quiet 3D rooms where you study next to other people." /></a>
+  <a href="https://outlawed.live/study"><img src="assets/ui/shot-characters.svg" width="415" alt="OUT Study character creator and the shared focus clock every room keeps." /></a>
+  <a href="https://outlawed.live/free-test"><img src="assets/ui/shot-tests.svg" width="415" alt="Outlawed mock tests: full papers, sectionals and earlier papers for CLAT and AILET." /></a>
+  <a href="https://outlawed.live/plans"><img src="assets/ui/shot-plans.svg" width="415" alt="Outlawed plan finder: three short questions, or ask Lexia in English or Hindi." /></a>
+  <a href="https://outlawed.live/one-liners"><img src="assets/ui/shot-oneliners.svg" width="415" alt="Outlawed one-liners: quick-fire GK and a daily current-affairs set." /></a>
+</p>
+
+<p align="center">
+  <sub><a href="https://outlawed.live">outlawed.live</a> · <a href="https://outlawed.live/study">OUT Study</a> · <a href="https://play.google.com/store/apps/details?id=com.outlawed.app">Android app</a></sub>
+</p>
+
+<p><img src="assets/ui/h-projects.svg" width="100%" alt="03 — More builds" /></p>
+
+<p align="center">
   <a href="https://notesmates.in"><img src="assets/ui/project-notesmates.svg" width="415" alt="NotesMates — RGPV's go-to notes platform. 100K+ page views, 2,000+ students. Next.js, Prisma, shadcn/ui, Razorpay." /></a>
   <a href="https://presentsir.in"><img src="assets/ui/project-presentsir.svg" width="415" alt="PresentSir — ESP32 smart attendance with custom firmware and a real-time cloud dashboard. ESP32, Next.js, Firebase, Flutter." /></a>
   <img src="assets/ui/project-gogreen.svg" width="415" alt="GoGreen — AI travel and city sustainability app built in 48 hours. Top 5 of 2,000+ at Kriyeta 4.0. React Native, Google Maps, TomTom, Clerk." />
@@ -41,14 +61,22 @@ I'm a Computer Science (AI & Data Science) student at LNCT Bhopal who would rath
 </p>
 
 <p align="center">
-  <sub>Also worked on, as an intern: <a href="https://www.anugatai.com">Anugat AI</a> (app and website) · <a href="https://ssb.calmchase.com">SSB CalmChase</a> (app and website) · <a href="https://www.themediatimes.live">The Media Times</a> · and shipped <a href="https://play.google.com/store/apps/details?id=provider.in">Provider</a> (find hostels, PGs and flats)</sub>
+  <sub>Also shipped: <a href="https://play.google.com/store/apps/details?id=provider.in">Provider</a> (find hostels, PGs and flats) · <a href="http://energinai.com/">energinai.com</a></sub>
 </p>
 
-<p><img src="assets/ui/h-honors.svg" width="100%" alt="03 — Battle record" /></p>
+<p><img src="assets/ui/h-work.svg" width="100%" alt="04 — Worked with" /></p>
+
+<p align="center">
+  <a href="https://www.anugatai.com"><img src="assets/ui/work-anugat.svg" width="415" alt="Anugat AI — intern, part-time. Worked on the app and the website of an AI platform that runs academic operations for colleges." /></a>
+  <a href="https://ssb.calmchase.com"><img src="assets/ui/work-ssb.svg" width="415" alt="SSB CalmChase — intern, part-time. Worked on the app and the website of an AI-evaluated SSB practice platform for NDA, CDS and AFCAT aspirants." /></a>
+  <a href="https://www.themediatimes.live"><img src="assets/ui/work-mediatimes.svg" width="415" alt="The Media Times — a live newsroom in English, Hindi and Marathi, built during my CalmChase internship. Next.js, WordPress, i18n." /></a>
+</p>
+
+<p><img src="assets/ui/h-honors.svg" width="100%" alt="05 — Battle record" /></p>
 
 <p><img src="assets/ui/honors.svg" width="100%" alt="Top 5 of 2,000+ teams at Kriyeta 4.0 National Hackathon. Top 8 of 3,000+ teams at Prayatna 2.0, solo. 2nd prize at the LNCT Website Development Competition. Best AI/ML Solution at the Testverse Hack-to-Hire Ideathon. Top 11 at SAMADHAN 2.0." /></p>
 
-<p><img src="assets/ui/h-stack.svg" width="100%" alt="04 — Loadout" /></p>
+<p><img src="assets/ui/h-stack.svg" width="100%" alt="06 — Loadout" /></p>
 
 <p><img src="assets/ui/stack.svg" width="100%" alt="Frontend: React, Next.js, TypeScript, Tailwind, GSAP, Three.js, shadcn/ui. Backend: Node.js, Python, Django, Prisma, MongoDB, MySQL, Firebase. Mobile: React Native, Flutter. Cloud and DevOps: Google Cloud, AWS, Docker, GitHub Actions, Vercel, Linux. Hardware and AI: ESP32, Arduino, C/C++, Gemini AI." /></p>
 
@@ -60,7 +88,7 @@ I'm a Computer Science (AI & Data Science) student at LNCT Bhopal who would rath
   <sub><a href="https://didactic-pancake-5yz9.onrender.com/">Live app</a> · <a href="https://github.com/jattu8602/didactic-pancake/issues">Open issues</a> · <a href="https://github.com/jattu8602/didactic-pancake/fork">Fork it</a> · For education and legitimate outreach only. No spam, no scraping for marketing.</sub>
 </p>
 
-<p><img src="assets/ui/h-activity.svg" width="100%" alt="05 — Activity" /></p>
+<p><img src="assets/ui/h-activity.svg" width="100%" alt="07 — Activity" /></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jattu8602/jattu8602/output/pacman-contribution-graph-dark.svg" />

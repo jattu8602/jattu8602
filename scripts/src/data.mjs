@@ -33,7 +33,9 @@ export const stats = [
 
 export const sections = [
   { id: 'about', title: 'ABOUT', jp: '自己紹介' },
-  { id: 'projects', title: 'SHIPPED', jp: '作品' },
+  { id: 'flagship', title: 'OUTLAWED 2.0', jp: '代表作' },
+  { id: 'projects', title: 'MORE BUILDS', jp: '作品' },
+  { id: 'work', title: 'WORKED WITH', jp: '職歴' },
   { id: 'honors', title: 'BATTLE RECORD', jp: '戦績' },
   { id: 'stack', title: 'LOADOUT', jp: '装備' },
   { id: 'activity', title: 'ACTIVITY', jp: '活動記録' },
@@ -41,12 +43,6 @@ export const sections = [
 
 // accent: orange | cyan | hot | violet | amber
 export const projects = [
-  {
-    id: 'outlawed', name: 'Outlawed 2.0', tag: 'Flagship · Solo build', accent: 'hot', logo: null,
-    desc: 'A whole life in law on one platform: CLAT mock tests, the Lexia study assistant, and OUT Study, 3D rooms where students study side by side.',
-    metric: '6 career stages · 5 3D study rooms', linkLabel: 'outlawed.live',
-    tech: ['Next.js', '3D rooms', 'AI assistant', 'Android'],
-  },
   {
     id: 'notesmates', name: 'NotesMates', tag: 'EdTech platform', accent: 'orange', logo: 'notesmates.png',
     desc: "RGPV's go-to notes platform: study material, PYQs and academic tools, with subscriptions and Razorpay payments built in.",
@@ -76,6 +72,51 @@ export const projects = [
     desc: 'Flutter app that gets college students the assignment help they need, straight from their phone.',
     metric: 'Live on Google Play', linkLabel: 'Play Store',
     tech: ['Flutter', 'Android'],
+  },
+];
+
+// The flagship gets its own banner and screenshot gallery instead of a card.
+export const flagship = {
+  name: 'Outlawed 2.0', jp: '代表作', tag: 'Flagship · Solo build · Design to deploy', link: 'outlawed.live',
+  lead: 'The product I am proudest of, designed and built end to end. It started as a CLAT mock-test site. Version 2.0 is a platform for a whole life in law, with OUT Study, a set of 3D study rooms, living inside it.',
+  facts: [
+    { value: '6', label: 'career stages' },
+    { value: '5', label: '3D study rooms' },
+    { value: '58', label: 'daily GK sets' },
+    { value: '2', label: 'languages in Lexia' },
+  ],
+  tech: ['Next.js', '3D study rooms', 'AI assistant', 'Android app'],
+};
+
+// file: source screenshot in assets/shots, embedded into a framed card.
+export const shots = [
+  { id: 'home', file: 'outlawed-home.webp', url: 'outlawed.live', accent: 'hot', title: 'One journey, six stages', sub: 'The home screen asks one question: where are you now?' },
+  { id: 'study', file: 'outlawed-study.webp', url: 'outlawed.live/study', accent: 'amber', title: 'OUT Study', sub: 'Five quiet 3D rooms where you study next to other people.' },
+  { id: 'characters', file: 'outlawed-characters.webp', url: 'outlawed.live/study', accent: 'cyan', title: 'Characters and one shared clock', sub: 'Build someone who looks like you. Every room keeps the same hour.' },
+  { id: 'tests', file: 'outlawed-tests.webp', url: 'outlawed.live/free-test', accent: 'violet', title: 'Mock tests', sub: 'Full papers, sectionals and earlier papers for CLAT and AILET.' },
+  { id: 'plans', file: 'outlawed-plans.webp', url: 'outlawed.live/plans', accent: 'orange', title: 'Plan finder with Lexia', sub: 'Three short questions, or ask Lexia in English or Hindi.' },
+  { id: 'oneliners', file: 'outlawed-oneliners.webp', url: 'outlawed.live/one-liners', accent: 'hot', title: 'One-liners', sub: 'Quick-fire GK and a fresh current-affairs set every day.' },
+];
+
+// Teams I worked with as an intern. I contributed to these; I did not build them alone.
+export const work = [
+  {
+    id: 'anugat', name: 'Anugat AI', tag: 'Intern · Part-time', accent: 'violet', logo: null,
+    desc: 'Worked on the app and the website of an AI platform that runs academic operations for colleges: class planning, lectures and student feedback.',
+    metric: 'App and website', linkLabel: 'anugatai.com',
+    tech: ['App', 'Website', 'AI product'],
+  },
+  {
+    id: 'ssb', name: 'SSB CalmChase', tag: 'Intern · Part-time', accent: 'amber', logo: null,
+    desc: 'Worked on the app and the website of an AI-evaluated SSB practice platform for NDA, CDS and AFCAT aspirants, with daily drills and a leaderboard.',
+    metric: 'App and website', linkLabel: 'ssb.calmchase.com',
+    tech: ['App', 'Website', 'AI evaluation'],
+  },
+  {
+    id: 'mediatimes', name: 'The Media Times', tag: 'Internship work', accent: 'cyan', logo: null,
+    desc: 'A live newsroom in English, Hindi and Marathi with a breaking-news ticker and regional desks. Built during my CalmChase internship.',
+    metric: 'Three languages', linkLabel: 'themediatimes.live',
+    tech: ['Next.js', 'WordPress', 'i18n'],
   },
 ];
 
