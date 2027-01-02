@@ -1,4 +1,4 @@
-// Shared helpers: fonts -> outlined paths, palette, small SVG utilities.
+// Shared helpers: fonts -> outlined paths, the Outlawed palette, small SVG utilities.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -12,29 +12,41 @@ const load = (rel) => {
   return opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
 };
 
+// Outlawed's own pairing: Gabarito for headings, Figtree for body copy.
 export const FONTS = {
-  display: load('@fontsource/unbounded/files/unbounded-latin-900-normal.woff'),
-  displayBold: load('@fontsource/unbounded/files/unbounded-latin-700-normal.woff'),
-  body: load('@fontsource/manrope/files/manrope-latin-500-normal.woff'),
-  bodyBold: load('@fontsource/manrope/files/manrope-latin-700-normal.woff'),
+  display: load('@fontsource/gabarito/files/gabarito-latin-800-normal.woff'),
+  displayBold: load('@fontsource/gabarito/files/gabarito-latin-700-normal.woff'),
+  body: load('@fontsource/figtree/files/figtree-latin-500-normal.woff'),
+  bodyBold: load('@fontsource/figtree/files/figtree-latin-700-normal.woff'),
   mono: load('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff'),
   monoBold: load('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff'),
-  jp: load('@fontsource/dela-gothic-one/files/dela-gothic-one-japanese-400-normal.woff'),
 };
 
+// The palette is Outlawed's, light and dark. Themed colours are CSS variables that flip with the
+// viewer's colour scheme; svg() writes both sets into every file.
+const LIGHT = {
+  paper: '#fdfbf6', paper2: '#f4f0e7', card: '#ffffff', lav: '#cdc1ee', lav2: '#b9a9e6', line: '#e6decd',
+  ink: '#1b1626', ink2: '#575064', ink3: '#8a8397',
+  slab: '#1b1626', onSlab: '#ffc53d', pill: '#1b1626', onPill: '#fdfbf6',
+  tLav: '#ece5fb', tYellow: '#ffedc9', tMint: '#dcf3e6', tPeach: '#fde3df', tBlue: '#e2e8ff',
+  aPurple: '#5a2f8f', aAmber: '#8a5a00', aGreen: '#1f7a4f', aOrange: '#c2530d', aBlue: '#3447b5',
+};
+const DARK = {
+  paper: '#1c1826', paper2: '#262132', card: '#2b2538', lav: '#2a1f40', lav2: '#3a2c58', line: '#3a3150',
+  ink: '#f6f1e7', ink2: '#bdb5c6', ink3: '#968ea1',
+  slab: '#0d0a14', onSlab: '#ffc53d', pill: '#ffc53d', onPill: '#1b1626',
+  tLav: '#2f2547', tYellow: '#40300f', tMint: '#16382b', tPeach: '#4a1d1a', tBlue: '#222c57',
+  aPurple: '#c3a9f5', aAmber: '#ffc53d', aGreen: '#6fd3a0', aOrange: '#ff9a57', aBlue: '#9aa8ff',
+};
+const kebab = (k) => k.replace(/[A-Z]/g, (m) => '-' + m.toLowerCase());
+const vars = (set) => Object.entries(set).map(([k, v]) => `--${kebab(k)}:${v}`).join(';');
+const THEME = `:root{${vars(LIGHT)}}@media (prefers-color-scheme:dark){:root{${vars(DARK)}}}`;
+
 export const C = {
-  ink: '#08080d',
-  panel: '#101018',
-  panel2: '#171722',
-  line: '#2a2a3c',
-  text: '#f6f2ea',
-  mute: '#9391a6',
-  dim: '#5d5b72',
-  orange: '#ff8a1f',
-  amber: '#ffc247',
-  hot: '#ff3d6e',
-  cyan: '#3fe8dc',
-  violet: '#8f7bff',
+  ...Object.fromEntries(Object.keys(LIGHT).map((k) => [k, `var(--${kebab(k)})`])),
+  // The same in both schemes.
+  purple: '#5a2f8f', purple2: '#4a2478', purple3: '#7b4fc4', yellow: '#ffc53d', yellow2: '#f2ad1c', orange: '#f47b2f',
+  mint: '#bfe3d0', mint2: '#9fd2b9', green: '#2fa36b', white: '#ffffff', night: '#1b1626', night2: '#2a2338', cream: '#fdfbf6',
 };
 
 const r2 = (n) => Math.round(n * 100) / 100;
@@ -50,7 +62,7 @@ const glyphDefs = new Map();
 const GU = 100; // size the shared glyph outlines are stored at
 
 // Outlined text. anchor: start | middle | end.
-export function T(str, { x = 0, y = 0, font = 'body', size = 16, fill = C.text, anchor = 'start', ls = 0, attrs = '' } = {}) {
+export function T(str, { x = 0, y = 0, font = 'body', size = 16, fill = C.ink, anchor = 'start', ls = 0, attrs = '' } = {}) {
   const f = FONTS[font];
   for (const ch of str) {
     if (ch !== ' ' && f.charToGlyph(ch).index === 0) throw new Error(`Glyph missing for "${ch}" in font ${font} ("${str}")`);
@@ -92,7 +104,7 @@ export function paragraph(str, { x, y, width, lineHeight, maxLines = 99, ...opts
 }
 
 // Pill chip with outlined mono label. Returns {svg, w}.
-export function chip(label, { x, y, h = 22, font = 'mono', size = 10.5, fg = C.text, bg = 'none', stroke = C.line, padX = 9, ls = 0.4, r } = {}) {
+export function chip(label, { x, y, h = 22, font = 'mono', size = 10.5, fg = C.ink, bg = 'none', stroke = C.line, padX = 9, ls = 0.4, r } = {}) {
   const tw = textWidth(label, { font, size, ls });
   const w = r2(tw + padX * 2);
   const rr = r ?? h / 2;
@@ -124,7 +136,7 @@ export function svg({ w, h, css = '', defs = '', body, title }) {
   defs += glyphs;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${title}">
 <title>${title}</title>
-<style>${css}${REDUCED}</style>
+<style>${THEME}${css}${REDUCED}</style>
 <defs>${defs}</defs>
 ${body}
 </svg>

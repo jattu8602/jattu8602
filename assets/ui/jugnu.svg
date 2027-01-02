@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280" role="img" aria-label="Jugnu, firefly · build companion">
+<title>Jugnu, firefly · build companion</title>
+<style>:root{--paper:#fdfbf6;--paper2:#f4f0e7;--card:#ffffff;--lav:#cdc1ee;--lav2:#b9a9e6;--line:#e6decd;--ink:#1b1626;--ink2:#575064;--ink3:#8a8397;--slab:#1b1626;--on-slab:#ffc53d;--pill:#1b1626;--on-pill:#fdfbf6;--t-lav:#ece5fb;--t-yellow:#ffedc9;--t-mint:#dcf3e6;--t-peach:#fde3df;--t-blue:#e2e8ff;--a-purple:#5a2f8f;--a-amber:#8a5a00;--a-green:#1f7a4f;--a-orange:#c2530d;--a-blue:#3447b5}@media (prefers-color-scheme:dark){:root{--paper:#1c1826;--paper2:#262132;--card:#2b2538;--lav:#2a1f40;--lav2:#3a2c58;--line:#3a3150;--ink:#f6f1e7;--ink2:#bdb5c6;--ink3:#968ea1;--slab:#0d0a14;--on-slab:#ffc53d;--pill:#ffc53d;--on-pill:#1b1626;--t-lav:#2f2547;--t-yellow:#40300f;--t-mint:#16382b;--t-peach:#4a1d1a;--t-blue:#222c57;--a-purple:#c3a9f5;--a-amber:#ffc53d;--a-green:#6fd3a0;--a-orange:#ff9a57;--a-blue:#9aa8ff}}
+.j-float{animation:jfloat 4.2s ease-in-out infinite}@keyframes jfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.j-shadow{animation:jshadow 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes jshadow{0%,100%{transform:scaleX(1);opacity:.16}50%{transform:scaleX(.84);opacity:.09}}
+.j-wl,.j-wr{animation:jwing .16s ease-in-out infinite alternate;transform-box:fill-box}
+.j-wl{transform-origin:100% 80%}.j-wr{transform-origin:0% 80%}
+@keyframes jwing{from{transform:rotate(0) scaleX(1)}to{transform:rotate(0) scaleX(.78)}}
+.j-halo{animation:jhalo 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes jhalo{0%,100%{transform:scale(.86);opacity:.55}50%{transform:scale(1.08);opacity:1}}
+.j-core{animation:jcore 2.6s ease-in-out infinite}@keyframes jcore{0%,100%{opacity:.35}50%{opacity:1}}
+.j-blink{animation:jblink 4.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes jblink{0%,43%,49%,100%{transform:scaleY(1)}46%{transform:scaleY(.08)}}
+.j-wave{animation:jwave 1.1s ease-in-out infinite;transform-box:fill-box;transform-origin:20% 95%}@keyframes jwave{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(20deg)}}
+.j-al{animation:jant 3s ease-in-out infinite;transform-box:fill-box;transform-origin:100% 100%}.j-ar{animation:jant 3s ease-in-out infinite reverse;transform-box:fill-box;transform-origin:0% 100%}
+@keyframes jant{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(7deg)}}
+.j-sleep{animation:jbreath 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}@keyframes jbreath{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.025)}}
+.j-sleep .j-halo{animation-duration:3.6s}.j-sleep .j-core{animation-duration:3.6s}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}</style>
+<defs><radialGradient id="j-halo"><stop offset="0" stop-color="#ffc53d" stop-opacity=".75"/><stop offset=".55" stop-color="#ffc53d" stop-opacity=".22"/><stop offset="1" stop-color="#ffc53d" stop-opacity="0"/></radialGradient></defs>
+<circle cx="140" cy="140" r="134" fill="var(--lav)"/><g transform="translate(20,14)">
+<ellipse class="j-shadow" cx="120" cy="249" rx="52" ry="6.5" fill="#1b1626" opacity=".16"/>
+<g class="j-float">
+  <g class="j-wl"><ellipse cx="60" cy="132" rx="29" ry="50" transform="rotate(-30 60 132)" fill="#bfe3d0" stroke="#7fc3a1" stroke-width="2.5" opacity=".92"/><path d="M78,150 Q58,128 46,98" fill="none" stroke="#7fc3a1" stroke-width="2" stroke-linecap="round" opacity=".8"/></g>
+  <g class="j-wr"><ellipse cx="180" cy="132" rx="29" ry="50" transform="rotate(30 180 132)" fill="#bfe3d0" stroke="#7fc3a1" stroke-width="2.5" opacity=".92"/><path d="M162,150 Q182,128 194,98" fill="none" stroke="#7fc3a1" stroke-width="2" stroke-linecap="round" opacity=".8"/></g>
+  <circle class="j-halo" cx="120" cy="208" r="70" fill="url(#j-halo)"/>
+  <ellipse cx="120" cy="206" rx="42" ry="36" fill="#ffc53d" stroke="#e39d12" stroke-width="3"/>
+  <ellipse class="j-core" cx="120" cy="212" rx="30" ry="24" fill="#fff1ba"/>
+  <path d="M82,204 Q120,220 158,204 M92,224 Q120,236 148,224" fill="none" stroke="#e39d12" stroke-width="2.4" stroke-linecap="round" opacity=".75"/>
+  <ellipse cx="120" cy="166" rx="46" ry="42" fill="#7b4fc4" stroke="#2e1a52" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="120" cy="175" rx="29" ry="26" fill="#e4dcf7"/>
+  <ellipse cx="90" cy="206" rx="13" ry="8" fill="#5a2f8f" stroke="#2e1a52" stroke-width="3" stroke-linejoin="round"/><ellipse cx="150" cy="206" rx="13" ry="8" fill="#5a2f8f" stroke="#2e1a52" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="78" cy="168" rx="9.5" ry="17" transform="rotate(18 78 168)" fill="#7b4fc4" stroke="#2e1a52" stroke-width="3" stroke-linejoin="round"/>
+  <g class="j-wave"><ellipse cx="172" cy="136" rx="9.5" ry="19" transform="rotate(-30 172 136)" fill="#7b4fc4" stroke="#2e1a52" stroke-width="3" stroke-linejoin="round"/></g>
+  <ellipse cx="120" cy="90" rx="62" ry="54" fill="#7b4fc4" stroke="#2e1a52" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M60,96 C56,18 184,18 180,96" fill="none" stroke="#c2530d" stroke-width="11" stroke-linecap="round"/>
+  <path d="M60,96 C56,18 184,18 180,96" fill="none" stroke="#f47b2f" stroke-width="6.5" stroke-linecap="round"/>
+  <g class="j-al"><path d="M102,40 Q94,16 76,13" fill="none" stroke="#2e1a52" stroke-width="4.5" stroke-linecap="round"/><circle cx="74" cy="13" r="7.5" fill="#ffc53d" stroke="#e39d12" stroke-width="2.5"/></g>
+  <g class="j-ar"><path d="M138,40 Q146,16 164,13" fill="none" stroke="#2e1a52" stroke-width="4.5" stroke-linecap="round"/><circle cx="166" cy="13" r="7.5" fill="#ffc53d" stroke="#e39d12" stroke-width="2.5"/></g>
+  <rect x="45" y="76" width="21" height="38" rx="10.5" fill="#f47b2f" stroke="#c2530d" stroke-width="2.8"/>
+  <rect x="174" y="76" width="21" height="38" rx="10.5" fill="#f47b2f" stroke="#c2530d" stroke-width="2.8"/>
+  <ellipse cx="120" cy="99" rx="46" ry="36" fill="#f7f1ff"/>
+  <g class="j-blink"><circle cx="101" cy="92" r="11.5" fill="#1b1626"/><circle cx="139" cy="92" r="11.5" fill="#1b1626"/>
+       <circle cx="97.5" cy="88" r="4.2" fill="#fff"/><circle cx="135.5" cy="88" r="4.2" fill="#fff"/><circle cx="105" cy="96.5" r="1.9" fill="#fff"/><circle cx="143" cy="96.5" r="1.9" fill="#fff"/></g>
+  <ellipse cx="84" cy="108" rx="8.5" ry="5.2" fill="#ff9db0" opacity=".85"/><ellipse cx="156" cy="108" rx="8.5" ry="5.2" fill="#ff9db0" opacity=".85"/>
+  <path d="M108,107 Q120,126 132,107 Z" fill="#3a1d4f" stroke="#3a1d4f" stroke-width="2" stroke-linejoin="round"/><path d="M114,114 Q120,121 126,114 Q120,111 114,114Z" fill="#ff7f9e"/>
+</g></g>
+</svg>

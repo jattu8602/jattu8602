@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 59 38" width="59" height="38" role="img" aria-label="X">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 61 38" width="61" height="38" role="img" aria-label="X">
 <title>X</title>
-<style>@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}</style>
-<defs><path id="bodyBold-55" d="M15.9 0L1 0L25.4-36.4L1.7-72L16.4-72L32.9-46.7L49.1-72L64.0-72L40.3-36.4L64.5 0L49.8 0L32.9-26.2L15.9 0Z"/></defs>
-<rect x=".5" y=".5" width="58" height="37" rx="19" fill="#101018" stroke="#2a2a3c"/>
-<path transform="translate(14,11) scale(0.67)" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" fill="#f6f2ea"/>
-<g fill="#f6f2ea" ><use href="#bodyBold-55" transform="translate(38,23.6) scale(0.13)"/></g>
+<style>:root{--paper:#fdfbf6;--paper2:#f4f0e7;--card:#ffffff;--lav:#cdc1ee;--lav2:#b9a9e6;--line:#e6decd;--ink:#1b1626;--ink2:#575064;--ink3:#8a8397;--slab:#1b1626;--on-slab:#ffc53d;--pill:#1b1626;--on-pill:#fdfbf6;--t-lav:#ece5fb;--t-yellow:#ffedc9;--t-mint:#dcf3e6;--t-peach:#fde3df;--t-blue:#e2e8ff;--a-purple:#5a2f8f;--a-amber:#8a5a00;--a-green:#1f7a4f;--a-orange:#c2530d;--a-blue:#3447b5}@media (prefers-color-scheme:dark){:root{--paper:#1c1826;--paper2:#262132;--card:#2b2538;--lav:#2a1f40;--lav2:#3a2c58;--line:#3a3150;--ink:#f6f1e7;--ink2:#bdb5c6;--ink3:#968ea1;--slab:#0d0a14;--on-slab:#ffc53d;--pill:#ffc53d;--on-pill:#1b1626;--t-lav:#2f2547;--t-yellow:#40300f;--t-mint:#16382b;--t-peach:#4a1d1a;--t-blue:#222c57;--a-purple:#c3a9f5;--a-amber:#ffc53d;--a-green:#6fd3a0;--a-orange:#ff9a57;--a-blue:#9aa8ff}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}</style>
+<defs><path id="bodyBold-56" d="M17.5 0L1 0L26.3-35.8L1.5-70L17.8-70L34-46.8L50.1-70L66.4-70L41.6-35.9L66.9 0L50.4 0L34-24.6L17.5 0Z"/></defs>
+<rect x=".75" y=".75" width="59.5" height="36.5" rx="18.25" fill="var(--paper)" stroke="var(--line)" stroke-width="1.5"/>
+<path transform="translate(15,11) scale(0.67)" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" fill="var(--ink)"/>
+<g fill="var(--ink)" ><use href="#bodyBold-56" transform="translate(39,23.6) scale(0.13)"/></g>
 </svg>
