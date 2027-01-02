@@ -2,7 +2,7 @@
 
 <div align="center">
   <a href="https://www.niteshjatin.me/">
-    <img src="assets/ui/hero.svg" width="100%" alt="Nitesh Chourasiya — AI & Full Stack Engineer, IoT & Hardware Developer. Open for roles. niteshjatin.me" />
+    <img src="assets/ui/hero.svg" width="100%" alt="Hi, I'm Nitesh. I ship products people use. AI and full-stack engineer from Bhopal, India: web, mobile and the ESP32 hardware behind them. Open for roles. With Jugnu the firefly, my build companion." />
   </a>
 </div>
 
@@ -19,6 +19,11 @@
 </p>
 
 <p><img src="assets/ui/stats.svg" width="100%" alt="100K+ platform views · Top 5 of 2,000+ teams · 15+ live repos and apps · 2,000+ active students" /></p>
+
+> <img src="assets/ui/jugnu.svg" width="56" align="left" alt="Jugnu the firefly" />
+> **Meet Jugnu** (जुगनू, "firefly"), my build companion. His lantern glows whenever something ships, and he naps in the footer when the work is done.
+
+<br clear="left" />
 
 <p><img src="assets/ui/h-about.svg" width="100%" alt="01 — About" /></p>
 
@@ -72,16 +77,16 @@ I'm a Computer Science (AI & Data Science) student at LNCT Bhopal who would rath
   <a href="https://www.themediatimes.live"><img src="assets/ui/work-mediatimes.svg" width="415" alt="The Media Times — a live newsroom in English, Hindi and Marathi, built during my CalmChase internship. Next.js, WordPress, i18n." /></a>
 </p>
 
-<p><img src="assets/ui/h-honors.svg" width="100%" alt="05 — Battle record" /></p>
+<p><img src="assets/ui/h-honors.svg" width="100%" alt="05 — Wins" /></p>
 
 <p><img src="assets/ui/honors.svg" width="100%" alt="Top 5 of 2,000+ teams at Kriyeta 4.0 National Hackathon. Top 8 of 3,000+ teams at Prayatna 2.0, solo. 2nd prize at the LNCT Website Development Competition. Best AI/ML Solution at the Testverse Hack-to-Hire Ideathon. Top 11 at SAMADHAN 2.0." /></p>
 
-<p><img src="assets/ui/h-stack.svg" width="100%" alt="06 — Loadout" /></p>
+<p><img src="assets/ui/h-stack.svg" width="100%" alt="06 — Toolkit" /></p>
 
-<p><img src="assets/ui/stack.svg" width="100%" alt="Frontend: React, Next.js, TypeScript, Tailwind, GSAP, Three.js, shadcn/ui. Backend: Node.js, Python, Django, Prisma, MongoDB, MySQL, Firebase. Mobile: React Native, Flutter. Cloud and DevOps: Google Cloud, AWS, Docker, GitHub Actions, Vercel, Linux. Hardware and AI: ESP32, Arduino, C/C++, Gemini AI." /></p>
+<p><img src="assets/ui/stack.svg" width="100%" alt="Languages: JavaScript, TypeScript, Python, C, C++, Java, Dart, HTML, CSS, Bash. Frontend: React, Next.js, Tailwind, GSAP, Three.js, Framer Motion, shadcn/ui, Vite. Backend and data: Node.js, Django, Prisma, MongoDB, MySQL, Firebase. Mobile: React Native, Flutter, Android. AI and hardware: Gemini AI, ESP32, Arduino. Cloud and DevOps: Google Cloud, AWS, Docker, GitHub Actions, Vercel, Render, Linux, Ubuntu. Tools: Git, GitHub, Figma, Vim." /></p>
 
 <a href="https://github.com/jattu8602/didactic-pancake">
-  <img src="assets/ui/quest.svg" width="100%" alt="Open source quest: India College Data — an open directory of contact details for every college in India. Fork it, add your college, open a PR." />
+  <img src="assets/ui/quest.svg" width="100%" alt="Open source: India College Data — an open directory of contact details for every college in India. Fork it, add your college, open a PR." />
 </a>
 
 <p align="center">
@@ -97,15 +102,23 @@ I'm a Computer Science (AI & Data Science) student at LNCT Bhopal who would rath
 </picture>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=jattu8602&hide_border=true&border_radius=16&background=101018&stroke=2a2a3c&ring=ff8a1f&fire=ff3d6e&currStreakNum=f6f2ea&sideNums=f6f2ea&currStreakLabel=ff8a1f&sideLabels=9391a6&dates=5d5b72" width="70%" alt="GitHub streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=jattu8602&hide_border=true&border_radius=20&background=1c1826&stroke=3a3150&ring=ffc53d&fire=f47b2f&currStreakNum=f6f1e7&sideNums=f6f1e7&currStreakLabel=ffc53d&sideLabels=bdb5c6&dates=bdb5c6" />
+    <img src="https://streak-stats.demolab.com/?user=jattu8602&hide_border=true&border_radius=20&background=fdfbf6&stroke=e6decd&ring=5a2f8f&fire=f47b2f&currStreakNum=1b1626&sideNums=1b1626&currStreakLabel=5a2f8f&sideLabels=575064&dates=575064" alt="GitHub streak" />
+  </picture>
 </p>
 
-<p><img src="https://github-readme-activity-graph.vercel.app/graph?username=jattu8602&bg_color=101018&color=ff8a1f&line=ff8a1f&point=f6f2ea&area=true&area_color=ff8a1f&hide_border=true&radius=16&hide_title=true" width="100%" alt="Contribution activity graph" /></p>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jattu8602&bg_color=1c1826&color=bdb5c6&line=ffc53d&point=f6f1e7&area=true&area_color=ffc53d&hide_border=true&radius=20&hide_title=true" />
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jattu8602&bg_color=fdfbf6&color=575064&line=5a2f8f&point=1b1626&area=true&area_color=5a2f8f&hide_border=true&radius=20&hide_title=true" alt="Contribution activity graph" />
+  </picture>
+</p>
 
 <a href="mailto:chaurasiyanitesh68@gmail.com">
   <img src="assets/ui/footer.svg" width="100%" alt="Thanks for dropping by. Got an idea worth shipping? My inbox is open." />
 </a>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jattu8602&label=VISITORS&color=ff8a1f&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=jattu8602&label=VISITORS&color=5a2f8f&style=flat-square" alt="Profile views" />
 </p>

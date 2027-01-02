@@ -1,44 +1,59 @@
 // Everything the README art says lives here. Edit, then `npm run build`.
 
 export const profile = {
-  first: 'NITESH',
-  last: 'CHOURASIYA',
-  nameJp: 'ニテーシュ・チョウラシヤ',
-  verticalJp: 'フルスタック開発者', // "full-stack developer", set vertically on the banner edge
-  status: 'OPEN FOR ROLES',
-  roles: ['AI & Full Stack Engineer', 'IoT & Hardware Developer', 'Top 5 of 2,000+ @ Kriyeta 4.0', 'Building from Bhopal, India'],
-  meta: 'B.TECH CSE (AI & DS) · LNCT BHOPAL',
+  name: 'Nitesh Chourasiya',
+  mark: 'NITESH', // wordmark in the sidebar and the search box
+  status: 'Open for roles',
+  // [line 1, line 2 lead-in, highlighted words, line 3]
+  headline: ["Hi, I'm Nitesh.", 'I ship', 'products', 'people use.'],
+  sub: 'AI and full-stack engineer from Bhopal, India. Web, mobile and the ESP32 hardware behind them.',
   site: 'niteshjatin.me',
+  cta2: 'Say hello',
+  meta: 'B.TECH CSE (AI & DS) · LNCT BHOPAL',
+  nav: [
+    { label: 'Overview', icon: 'home' },
+    { label: 'Outlawed 2.0', icon: 'star' },
+    { label: 'More builds', icon: 'grid' },
+    { label: 'Worked with', icon: 'case' },
+    { label: 'Wins', icon: 'trophy' },
+    { label: 'Toolkit', icon: 'bolt' },
+  ],
   quest: {
-    label: 'Open source quest',
-    jp: '仲間募集中', // "looking for party members"
+    label: 'Open source',
     title: 'India College Data',
     desc: 'An open directory of contact details for every college in India. Fork it, add your college, open a PR.',
-    cta: 'JOIN THE QUEST',
+    cta: 'Join in',
     bubble: 'PRs welcome!',
   },
   footer: {
-    jp: 'またね', // "see you"
-    title: 'Thanks for dropping by.',
-    sub: 'Got an idea worth shipping? My inbox is open.',
+    highlight: 'Thanks',
+    title: 'for dropping by.',
+    sub: 'Jugnu is napping. My inbox is not: got an idea worth shipping?',
   },
+};
+
+// The companion. "Jugnu" is Hindi for firefly. Rename him here and rebuild.
+export const companion = {
+  name: 'Jugnu',
+  role: 'firefly · build companion',
+  short: 'my build buddy',
 };
 
 export const stats = [
   { value: '100K+', label: 'Platform views' },
-  { value: 'TOP 5', label: 'of 2,000+ teams' },
+  { value: 'Top 5', label: 'of 2,000+ teams' },
   { value: '15+', label: 'Live repos & apps' },
   { value: '2,000+', label: 'Active students' },
 ];
 
 export const sections = [
-  { id: 'about', title: 'ABOUT', jp: '自己紹介' },
-  { id: 'flagship', title: 'OUTLAWED 2.0', jp: '代表作' },
-  { id: 'projects', title: 'MORE BUILDS', jp: '作品' },
-  { id: 'work', title: 'WORKED WITH', jp: '職歴' },
-  { id: 'honors', title: 'BATTLE RECORD', jp: '戦績' },
-  { id: 'stack', title: 'LOADOUT', jp: '装備' },
-  { id: 'activity', title: 'ACTIVITY', jp: '活動記録' },
+  { id: 'about', title: 'About' },
+  { id: 'flagship', title: 'Outlawed 2.0' },
+  { id: 'projects', title: 'More builds' },
+  { id: 'work', title: 'Worked with' },
+  { id: 'honors', title: 'Wins' },
+  { id: 'stack', title: 'Toolkit' },
+  { id: 'activity', title: 'Activity' },
 ];
 
 // accent: orange | cyan | hot | violet | amber
@@ -77,7 +92,7 @@ export const projects = [
 
 // The flagship gets its own banner and screenshot gallery instead of a card.
 export const flagship = {
-  name: 'Outlawed 2.0', jp: '代表作', tag: 'Flagship · Solo build · Design to deploy', link: 'outlawed.live',
+  name: 'Outlawed', version: '2.0', tag: 'Flagship · Solo build · Design to deploy', link: 'outlawed.live',
   lead: 'The product I am proudest of, designed and built end to end. It started as a CLAT mock-test site. Version 2.0 is a platform for a whole life in law, with OUT Study, a set of 3D study rooms, living inside it.',
   facts: [
     { value: '6', label: 'career stages' },
@@ -121,24 +136,26 @@ export const work = [
 ];
 
 export const honors = [
-  { rank: 'TOP 5', accent: 'orange', title: 'Kriyeta 4.0 National Hackathon', detail: 'Built GoGreen, an AI travel and city management app, in 48 hours.', field: '2,000+ teams' },
-  { rank: 'TOP 8', accent: 'cyan', title: 'Prayatna 2.0 Hackathon', detail: 'Went in solo with a Flutter + Firebase attendance app for PresentSir.', field: '3,000+ teams' },
-  { rank: '2ND PRIZE', accent: 'amber', title: 'LNCT Website Development Competition', detail: 'Cash prize for a web app built around the Gemini AI API.', field: '100+ teams' },
-  { rank: 'BEST AI/ML', accent: 'hot', title: 'Testverse Hack-to-Hire Ideathon', detail: 'Best AI/ML Solution for an automated intelligent assessment model.', field: 'Award' },
-  { rank: 'TOP 11', accent: 'violet', title: 'SAMADHAN 2.0', detail: 'Shipped 8 to 10 new AI features into Outlawed during the event.', field: 'Finalist' },
+  { rank: 'Top 5', accent: 'orange', title: 'Kriyeta 4.0 National Hackathon', detail: 'Built GoGreen, an AI travel and city management app, in 48 hours.', field: '2,000+ teams' },
+  { rank: 'Top 8', accent: 'cyan', title: 'Prayatna 2.0 Hackathon', detail: 'Went in solo with a Flutter + Firebase attendance app for PresentSir.', field: '3,000+ teams' },
+  { rank: '2nd prize', accent: 'amber', title: 'LNCT Website Development Competition', detail: 'Cash prize for a web app built around the Gemini AI API.', field: '100+ teams' },
+  { rank: 'Best AI/ML', accent: 'hot', title: 'Testverse Hack-to-Hire Ideathon', detail: 'Best AI/ML Solution for an automated intelligent assessment model.', field: 'Award' },
+  { rank: 'Top 11', accent: 'violet', title: 'SAMADHAN 2.0', detail: 'Shipped 8 to 10 new AI features into Outlawed during the event.', field: 'Finalist' },
 ];
 
 // [label, simple-icons slug | null]
 export const stack = [
-  { group: 'Frontend', jp: 'フロント', items: [['React', 'react'], ['Next.js', 'nextdotjs'], ['TypeScript', 'typescript'], ['Tailwind', 'tailwindcss'], ['GSAP', 'greensock'], ['Three.js', 'threedotjs'], ['shadcn/ui', 'shadcnui']] },
-  { group: 'Backend', jp: 'バック', items: [['Node.js', 'nodedotjs'], ['Python', 'python'], ['Django', 'django'], ['Prisma', 'prisma'], ['MongoDB', 'mongodb'], ['MySQL', 'mysql'], ['Firebase', 'firebase']] },
-  { group: 'Mobile', jp: 'モバイル', items: [['React Native', 'react'], ['Flutter', 'flutter']] },
-  { group: 'Cloud & DevOps', jp: 'クラウド', items: [['Google Cloud', 'googlecloud'], ['AWS', 'amazonaws'], ['Docker', 'docker'], ['GitHub Actions', 'githubactions'], ['Vercel', 'vercel'], ['Linux', 'linux']] },
-  { group: 'Hardware & AI', jp: 'ハード', items: [['ESP32', 'espressif'], ['Arduino', 'arduino'], ['C / C++', 'cplusplus'], ['Gemini AI', 'googlegemini']] },
+  { group: 'Languages', items: [['JavaScript', 'javascript'], ['TypeScript', 'typescript'], ['Python', 'python'], ['C', 'c'], ['C++', 'cplusplus'], ['Java', 'openjdk'], ['Dart', 'dart'], ['HTML', 'html5'], ['CSS', 'css3'], ['Bash', 'gnubash']] },
+  { group: 'Frontend', items: [['React', 'react'], ['Next.js', 'nextdotjs'], ['Tailwind', 'tailwindcss'], ['GSAP', 'greensock'], ['Three.js', 'threedotjs'], ['Framer Motion', 'framer'], ['shadcn/ui', 'shadcnui'], ['Vite', 'vite']] },
+  { group: 'Backend & data', items: [['Node.js', 'nodedotjs'], ['Django', 'django'], ['Prisma', 'prisma'], ['MongoDB', 'mongodb'], ['MySQL', 'mysql'], ['Firebase', 'firebase']] },
+  { group: 'Mobile', items: [['React Native', 'react'], ['Flutter', 'flutter'], ['Android', 'android']] },
+  { group: 'AI & hardware', items: [['Gemini AI', 'googlegemini'], ['ESP32', 'espressif'], ['Arduino', 'arduino']] },
+  { group: 'Cloud & DevOps', items: [['Google Cloud', 'googlecloud'], ['AWS', 'amazonaws'], ['Docker', 'docker'], ['GitHub Actions', 'githubactions'], ['Vercel', 'vercel'], ['Render', 'render'], ['Linux', 'linux'], ['Ubuntu', 'ubuntu']] },
+  { group: 'Tools', items: [['Git', 'git'], ['GitHub', 'github'], ['Figma', 'figma'], ['Vim', 'vim']] },
 ];
 
 export const socials = [
-  { id: 'portfolio', label: 'Portfolio', icon: 'vercel', color: '#ff8a1f' },
+  { id: 'portfolio', label: 'Portfolio', icon: 'vercel', color: '#7b4fc4' },
   { id: 'linkedin', label: 'LinkedIn', icon: 'linkedin' },
   { id: 'x', label: 'X', icon: 'x' },
   { id: 'youtube', label: 'YouTube', icon: 'youtube' },
