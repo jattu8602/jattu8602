@@ -40,8 +40,9 @@ export function jugnu({ mood = 'happy', wave = true, id = 'j' } = {}) {
     ? `<ellipse cx="120" cy="113" rx="4" ry="5" fill="${P.mouth}"/>`
     : `<path d="M108,107 Q120,126 132,107 Z" fill="${P.mouth}" stroke="${P.mouth}" stroke-width="2" stroke-linejoin="round"/><path d="M114,114 Q120,121 126,114 Q120,111 114,114Z" fill="${P.tongue}"/>`;
   const rightArm = wave && !asleep
-    ? `<g class="j-wave"><ellipse cx="172" cy="136" rx="9.5" ry="19" transform="rotate(-30 172 136)" fill="${P.body}" ${s}/></g>`
+    ? `<g class="j-wave"><ellipse cx="181" cy="127" rx="10" ry="21" transform="rotate(-40 181 127)" fill="${P.body}" ${s}/></g>`
     : `<ellipse cx="162" cy="168" rx="9.5" ry="17" transform="rotate(-18 162 168)" fill="${P.body}" ${s}/>`;
+  const waving = wave && !asleep;
 
   return `
 <ellipse class="j-shadow" cx="120" cy="249" rx="52" ry="6.5" fill="#1b1626" opacity=".16"/>
@@ -58,7 +59,7 @@ export function jugnu({ mood = 'happy', wave = true, id = 'j' } = {}) {
   <ellipse cx="120" cy="175" rx="29" ry="26" fill="${P.belly}"/>
   <ellipse cx="90" cy="206" rx="13" ry="8" fill="${P.bodyDark}" ${s}/><ellipse cx="150" cy="206" rx="13" ry="8" fill="${P.bodyDark}" ${s}/>
   <ellipse cx="78" cy="168" rx="9.5" ry="17" transform="rotate(18 78 168)" fill="${P.body}" ${s}/>
-  ${rightArm}
+  ${waving ? '' : rightArm}
 
   <ellipse cx="120" cy="90" rx="62" ry="54" fill="${P.body}" ${s}/>
   <path d="M60,96 C56,18 184,18 180,96" fill="none" stroke="${P.phonesDark}" stroke-width="11" stroke-linecap="round"/>
@@ -72,5 +73,6 @@ export function jugnu({ mood = 'happy', wave = true, id = 'j' } = {}) {
   ${eyes}
   <ellipse cx="84" cy="108" rx="8.5" ry="5.2" fill="${P.cheek}" opacity=".85"/><ellipse cx="156" cy="108" rx="8.5" ry="5.2" fill="${P.cheek}" opacity=".85"/>
   ${mouth}
+  ${waving ? rightArm : ''}
 </g>`;
 }

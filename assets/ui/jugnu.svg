@@ -28,7 +28,6 @@
   <ellipse cx="120" cy="175" rx="29" ry="26" fill="#e4dcf7"/>
   <ellipse cx="90" cy="206" rx="13" ry="8" fill="#5a2f8f" stroke="#2e1a52" stroke-width="3" stroke-linejoin="round"/><ellipse cx="150" cy="206" rx="13" ry="8" fill="#5a2f8f" stroke="#2e1a52" stroke-width="3" stroke-linejoin="round"/>
   <ellipse cx="78" cy="168" rx="9.5" ry="17" transform="rotate(18 78 168)" fill="#7b4fc4" stroke="#2e1a52" stroke-width="3" stroke-linejoin="round"/>
-  <g class="j-wave"><ellipse cx="172" cy="136" rx="9.5" ry="19" transform="rotate(-30 172 136)" fill="#7b4fc4" stroke="#2e1a52" stroke-width="3" stroke-linejoin="round"/></g>
   <ellipse cx="120" cy="90" rx="62" ry="54" fill="#7b4fc4" stroke="#2e1a52" stroke-width="3" stroke-linejoin="round"/>
   <path d="M60,96 C56,18 184,18 180,96" fill="none" stroke="#c2530d" stroke-width="11" stroke-linecap="round"/>
   <path d="M60,96 C56,18 184,18 180,96" fill="none" stroke="#f47b2f" stroke-width="6.5" stroke-linecap="round"/>
@@ -41,5 +40,6 @@
        <circle cx="97.5" cy="88" r="4.2" fill="#fff"/><circle cx="135.5" cy="88" r="4.2" fill="#fff"/><circle cx="105" cy="96.5" r="1.9" fill="#fff"/><circle cx="143" cy="96.5" r="1.9" fill="#fff"/></g>
   <ellipse cx="84" cy="108" rx="8.5" ry="5.2" fill="#ff9db0" opacity=".85"/><ellipse cx="156" cy="108" rx="8.5" ry="5.2" fill="#ff9db0" opacity=".85"/>
   <path d="M108,107 Q120,126 132,107 Z" fill="#3a1d4f" stroke="#3a1d4f" stroke-width="2" stroke-linejoin="round"/><path d="M114,114 Q120,121 126,114 Q120,111 114,114Z" fill="#ff7f9e"/>
+  <g class="j-wave"><ellipse cx="181" cy="127" rx="10" ry="21" transform="rotate(-40 181 127)" fill="#7b4fc4" stroke="#2e1a52" stroke-width="3" stroke-linejoin="round"/></g>
 </g></g>
 </svg>
