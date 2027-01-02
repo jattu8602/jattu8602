@@ -18,7 +18,7 @@ export const jugnuCss = `
 .j-halo{animation:jhalo 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes jhalo{0%,100%{transform:scale(.86);opacity:.55}50%{transform:scale(1.08);opacity:1}}
 .j-core{animation:jcore 2.6s ease-in-out infinite}@keyframes jcore{0%,100%{opacity:.35}50%{opacity:1}}
 .j-blink{animation:jblink 4.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes jblink{0%,43%,49%,100%{transform:scaleY(1)}46%{transform:scaleY(.08)}}
-.j-wave{animation:jwave 1.1s ease-in-out infinite;transform-box:fill-box;transform-origin:20% 95%}@keyframes jwave{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(20deg)}}
+.j-wave{animation:jwave 1.1s ease-in-out infinite;transform-origin:0 0}@keyframes jwave{0%,100%{transform:rotate(22deg)}50%{transform:rotate(52deg)}}
 .j-al{animation:jant 3s ease-in-out infinite;transform-box:fill-box;transform-origin:100% 100%}.j-ar{animation:jant 3s ease-in-out infinite reverse;transform-box:fill-box;transform-origin:0% 100%}
 @keyframes jant{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(7deg)}}
 .j-sleep{animation:jbreath 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}@keyframes jbreath{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.025)}}
@@ -39,8 +39,11 @@ export function jugnu({ mood = 'happy', wave = true, id = 'j' } = {}) {
   const mouth = asleep
     ? `<ellipse cx="120" cy="113" rx="4" ry="5" fill="${P.mouth}"/>`
     : `<path d="M108,107 Q120,126 132,107 Z" fill="${P.mouth}" stroke="${P.mouth}" stroke-width="2" stroke-linejoin="round"/><path d="M114,114 Q120,121 126,114 Q120,111 114,114Z" fill="${P.tongue}"/>`;
+  // The waving arm pivots at the shoulder. It is drawn over the head so the hand stays visible,
+  // and a body-coloured patch then covers its base so it reads as growing out of the body.
   const rightArm = wave && !asleep
-    ? `<g class="j-wave"><ellipse cx="181" cy="127" rx="10" ry="21" transform="rotate(-40 181 127)" fill="${P.body}" ${s}/></g>`
+    ? `<g transform="translate(159 150)"><g class="j-wave"><ellipse cx="0" cy="-21" rx="10" ry="26" fill="${P.body}" ${s}/></g></g>
+  <clipPath id="${id}-sh"><circle cx="160" cy="150" r="15"/></clipPath><ellipse cx="120" cy="166" rx="44.6" ry="40.6" fill="${P.body}" clip-path="url(#${id}-sh)"/>`
     : `<ellipse cx="162" cy="168" rx="9.5" ry="17" transform="rotate(-18 162 168)" fill="${P.body}" ${s}/>`;
   const waving = wave && !asleep;
 
